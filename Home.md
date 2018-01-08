@@ -11,7 +11,7 @@ Household Manager
     * [Domain Model](Domain)
 
 2. Concept
-    * [Front-end Modeling]
+    * [Front-end Modeling](Front model)
 
 3. System Documentation
     * [Architecture](Architecture)
