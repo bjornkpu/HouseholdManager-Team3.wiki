@@ -5,12 +5,12 @@ Household Manager
 
 ##### WIKI Content:
 1. [Vision Document](link to pdf download)
-2. [System Documentation](System documentation) 
+2. System Documentation: 
   * [Java Class Diagram](Java class diagram) 
   * [Database EER](Database eer) 
   * [Source Code](Source code)
   * [Installation and User Manual](User manual) 
-3. [System Functionality](System functionality)
+3. System Functionality:
   * [User Stories](User stories)
   * [Domain Model](Domain model)
   * [Sequence Diagram](Sequence diagram)
