@@ -6,16 +6,16 @@
 ### WIKI Content:
 [Vision Document](link to pdf download)
 
-####1. System Demands
+1. System Demands
 
     * [Product Backlog](Backlog)
     * [Domain Model](Domain)
 
-####2. Concept
+2. Concept
 
     * [Front-end Modeling](Concept)
 
-####3. System Documentation
+3. System Documentation
 
     * [Architecture](Architecture)
     * [Class Diagram](Classes)
@@ -23,7 +23,7 @@
     * [Code Inspection and Testing](CITest)
     * [Security](Security)
     
-#### 4. User Guides
+4. User Guides
 
     * [Installation and Use](Install)
     * [FAQ](Faq)
