@@ -10,14 +10,17 @@ Household Manager
     * [Product Backlog](Backlog)
     * [Domain Model](Domain)
 
-2. System Documentation
+2. Concept
+    * [Front-end Modeling]
+
+3. System Documentation
     * [Architecture](Architecture)
     * [Class Diagram](Classes)
     * [Database Modeling](Database)
     * [Code Inspection and Testing](CITest)
     * [Security](Security)
     
-3. User Guides
+4. User Guides
     * [Installation and Use](Install)
     * [FAQ](Faq)
 
