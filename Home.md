@@ -1,24 +1,24 @@
 Household Manager
 -----
 
-###### Household Manager beskrivelse beskrivelse
+###### Household Manager description description
 
 ##### WIKI Content:
 [Vision Document](link to pdf download)
 
-1. Krav
-    * [Brukerspesifikasjoner](Backlog)
-    * [Domenemodell](Domenemodell)
+1. System Demands
+    * [Product Backlog](Backlog)
+    * [Domain Model](Domain)
 
-2. Systemdokumentasjon
-    * [Arkitektur](Arkitektur)
-    * [Klassediagram](Klassediagram)
-    * [Databasemodell](Databasemodell)
-    * [Kildekode og testing](Kodedok)
-    * [Sikkerhet](Sikkerhet)
+2. System Documentation
+    * [Architecture](Architecture)
+    * [Class Diagram](Classes)
+    * [Database Modeling](Database)
+    * [Code Inspection and Testing](CITest)
+    * [Security](Security)
     
-3. Brukerveiledning
-    * [Installasjon og bruk](Installasjon)
+3. User Guides
+    * [Installation and Use](Install)
     * [FAQ](Faq)
 
 Helpful pages for WIKI-editing in the **Markdown** format:
