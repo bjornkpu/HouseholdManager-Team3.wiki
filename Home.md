@@ -11,15 +11,15 @@ Household Manager
     * [Domenemodell](Domenemodell)
 
 2. Systemdokumentasjon
-    *[Arkitektur](Arkitektur)
-    *[Klassediagram](Klassediagram)
-    *[Databasemodell](Databasemodell)
-    *[Kildekode og testing](Kodedok)
-    *[Sikkerhet](Sikkerhet)
+    * [Arkitektur](Arkitektur)
+    * [Klassediagram](Klassediagram)
+    * [Databasemodell](Databasemodell)
+    * [Kildekode og testing](Kodedok)
+    * [Sikkerhet](Sikkerhet)
     
 3. Brukerveiledning
-    *[Installasjon og bruk]
-    *[FAQ]
+    * [Installasjon og bruk](Installasjon)
+    * [FAQ](Faq)
 
 Helpful pages for WIKI-editing in the **Markdown** format:
 
