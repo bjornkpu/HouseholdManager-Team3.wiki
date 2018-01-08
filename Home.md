@@ -4,17 +4,22 @@ Household Manager
 ###### Household Manager beskrivelse beskrivelse
 
 ##### WIKI Content:
-1. [Vision Document](link to pdf download)
-2. System Documentation: 
-  * [Java Class Diagram](Java class diagram) 
-  * [Database EER](Database eer) 
-  * [Source Code](Source code)
-  * [Installation and User Manual](User manual) 
-3. System Functionality:
-  * [User Stories](User stories)
-  * [Domain Model](Domain model)
-  * [Sequence Diagram](Sequence diagram)
-  * [Wireframes](Wireframes)
+[Vision Document](link to pdf download)
+
+1. Krav
+    * [Brukerspesifikasjoner](Backlog)
+    * [Domenemodell](Domenemodell)
+
+2. Systemdokumentasjon
+    *[Arkitektur](Arkitektur)
+    *[Klassediagram](Klassediagram)
+    *[Databasemodell](Databasemodell)
+    *[Kildekode og testing](Kodedok)
+    *[Sikkerhet](Sikkerhet)
+    
+3. Brukerveiledning
+    *[Installasjon og bruk]
+    *[FAQ]
 
 Helpful pages for WIKI-editing in the **Markdown** format:
 
@@ -23,6 +28,6 @@ Helpful pages for WIKI-editing in the **Markdown** format:
 
 [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 
-> The computer programmer is a creator of universes for which he alone is responsible. Universes of virtually unlimited complexity can be created in the form of computer programs. 
+> what the fuck is this shit
 
-*Joseph Weizenbaum*
+*Mahatma Ghandi*
