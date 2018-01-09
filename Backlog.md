@@ -1,1 +1,21 @@
-Some Markdown text with <span style="color:blue">some *red* text</span>.
+## Systemkrav / brukerhistorier
+
+#### Log-in og registrering
+
+
+#### Brukerprofiler
+
+
+#### Handleliste
+
+
+#### Gjøremålsliste
+
+
+#### Statistikk
+
+
+#### Sikkerhet
+
+
+#### Annet
