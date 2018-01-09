@@ -4,18 +4,19 @@
 ###### Household Manager description description
 
 ### WIKI Content:
-[Vijonsdokument](link to pdf download)
+[Visjonsdokument](link to pdf download)
 
-1. System Demands
+1. System og krav
 
     * [Systemkrav](Backlog)
     * [Domenemodell](Domain)
 
-2. Concept
+2. Konsept
 
-    * [Konsept-modellering](Concept)
+    * [Modellering](Concept)
+    * [Illustrasjoner](Illu)
 
-3. System Documentation
+3. Systemdokumentasjon
 
     * [Arkitektur](Architecture)
     * [Klasser](Classes)
@@ -23,13 +24,12 @@
     * [Kodeinspeksjon og Testing](CITest)
     * [Sikkerhet](Security)
     
-4. User Guides
+4. Installasjon og Bruk
 
-    * [Installasjon og Bruk](Install)
+    * [Brukermanual](Install)
     * [FAQ](Faq)
 
 Helpful pages for WIKI-editing in the **Markdown** format:
-
 
 [Markdown user help](https://gitlab.stud.iie.ntnu.no/help/user/markdown#wiki-specific-markdown)
 
