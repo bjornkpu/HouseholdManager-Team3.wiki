@@ -15,10 +15,10 @@ Lett å godkjenne utlegg Endret navn greit Ikke intuitive Edit information bokse
 Sjønner ikke at ”edit må trykkes på først.  
 Trykket etterpå på ”invite” i tro om at dette måtte gjøres hver gang text skal fylles inn i innput. Log ut gikk bra
 
-Hva er formålet med brukertesten?
+### Hva er formålet med brukertesten?  
 Formålet med denne brukertesten er å se om brukerne lett og intuitivt klarer å navigere seg rundt på siden. De skal også teste login, registrere brukere og shoppinglist. 
 
-2. Hvilken funksjonalitet skal testes?
+### 2. Hvilken funksjonalitet skal testes?
 - Navigere på siden
 - Login
 - Funksjonalitet på min profil siden
@@ -28,27 +28,27 @@ Formålet med denne brukertesten er å se om brukerne lett og intuitivt klarer �
 -legge til varer 
 -slette varer
 
-3. Hva slags system skal vi teste?
+### 3. Hva slags system skal vi teste?
 Household Manager
 
-4. Hva slags personer skal være testbrukere?
+### 4. Hva slags personer skal være testbrukere?
 - tilfeldige studenter ved NTNU, i alder 20-25 år
 
-5. Hvor skal testen foregå?
+### 5. Hvor skal testen foregå?
 - testen skal foregå ved Kalvskinnet NTNU Trondheim.
 
-6. Hva slags testutstyr skal brukerne benytte?
+### 6. Hva slags testutstyr skal brukerne benytte?
 - Laptop Windows
 
-7. Hvilke oppgaver skal brukerne få?
+### 7. Hvilke oppgaver skal brukerne få?
 - skal logge seg inn på systemet og navigere seg til shoppinglist
 -opprette en handleliste, legge til varer og slette varer
 -registrere en ny bruker
 
-8. Hvilken timeplan skal vi følge?
+### 8. Hvilken timeplan skal vi følge?
 - testen blir utført på en pc, er beregnet 10 min per bruker.
 
-9. Hvilke spørsmål skal vi stille brukerne før og etter testen?
+### 9. Hvilke spørsmål skal vi stille brukerne før og etter testen?
 ○ Før testen
 i. Demografiske spørsmål
 1. Kjønn
