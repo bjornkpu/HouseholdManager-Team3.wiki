@@ -11,10 +11,10 @@ User stories - utvidet versjon
   * Brukeren skal få all nødvendig informasjon overført fra ekstern kilde (10)
 ### Profil, passord og konto
 * Som en bruker vil jeg kunne logge ut av systemet, slik at jeg ikke bruker båndbredde på det når jeg er ferdig å bruke systemet (10)
-* Brukeren skal få informasjon om at han/hun er logget ut (8)
-* Brukeren skal bli sendt tilbake til innloggingssiden ved utlogging (8)
-* Brukeren skal ikke ta ressurser av siden når han/hun er logget ut (8)
-* Session skal invalideres (9)
+  * Brukeren skal få informasjon om at han/hun er logget ut (8)
+  * Brukeren skal bli sendt tilbake til innloggingssiden ved utlogging (8)
+  * Brukeren skal ikke ta ressurser av siden når han/hun er logget ut (8)
+  * Session skal invalideres (9)
 
 * Som en bruker vil jeg kunne oppdatere informasjonen systemet lagrer om meg, slik at jeg fremdeles kan være tilgjengelig hvis jeg bytter kontaktinformasjon (6)
   * Brukeren skal kunne bytte navn (3)
