@@ -46,8 +46,8 @@
 `-- pom.xml                                  <- Project config
 ```
 ## Classes
-![Class Diagram](https://raw.githubusercontent.com/bjornkpu/HouseholdManager-Team3/master/diagram.png)
-[Original picture here](https://raw.githubusercontent.com/bjornkpu/HouseholdManager-Team3/master/diagram.png)
+![Class Diagram](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/docs/class_diagram.png?raw=true)
+[Original picture here](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/docs/class_diagram.png?raw=true)
 
 ## REST-API
 TODODODODODOODOD
