@@ -1,5 +1,5 @@
 # Brukertest 1
-Notater under test:  
+### Notater under test:  
 Login bra  
 My profile gikk bra  
 Endring av navn gikk bra  
@@ -7,12 +7,12 @@ Sliter med å komme seg ut av my profile
 Finner ikke gruppeikoner  
  Finner add gjøremål lett  
 Lager gjøremål enkelt, skjønte ikke kalender  
-Slettet greit Fant shoppinglist og valgte lett shoppinglist 
-Vil ha knappene over shoppinglist grunnet lang shopinglist
- Legge til item gikk greit Markerte lett 
-Delete gikk fint Ikke intuitiv å finne create disbursement, men lett å utføre 
-Lett å godkjenne utlegg Endret navn greit Ikke intuitive Edit information bokser. 
-Sjønner ikke at ”edit må trykkes på først. 
+Slettet greit Fant shoppinglist og valgte lett shoppinglist  
+Vil ha knappene over shoppinglist grunnet lang shopinglist  
+ Legge til item gikk greit Markerte lett  
+Delete gikk fint Ikke intuitiv å finne create disbursement, men lett å utføre  
+Lett å godkjenne utlegg Endret navn greit Ikke intuitive Edit information bokser.  
+Sjønner ikke at ”edit må trykkes på først.  
 Trykket etterpå på ”invite” i tro om at dette måtte gjøres hver gang text skal fylles inn i innput. Log ut gikk bra
 
 Hva er formålet med brukertesten?
