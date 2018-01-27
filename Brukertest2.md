@@ -55,11 +55,11 @@ Mann
 Trondheim  
 4. Utdanning/yrke  
 Dataingeniør 1 året  
-### ii. Har brukerne brukt nettstedet før?  
+ii. Har brukerne brukt nettstedet før?  
 Nei  
-### iii. Har brukerne brukt lignende nettsteder før?  
+iii. Har brukerne brukt lignende nettsteder før?  
 Nei  
-### vi. Hva forventer brukerne av slike nettsteder?  
+vi. Hva forventer brukerne av slike nettsteder?  
 1. Minstekrav?  
 Skal være intuitivt og fungere uten store feil.  
 
