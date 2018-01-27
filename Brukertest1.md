@@ -48,45 +48,45 @@ Household Manager
 ### 8. Hvilken timeplan skal vi følge?
 - testen blir utført på en pc, er beregnet 10 min per bruker.
 
-### 9. Hvilke spørsmål skal vi stille brukerne før og etter testen?
-○ Før testen
-i. Demografiske spørsmål
-1. Kjønn
-Kvinne
-2. Alder
-23
-3. Bosted (by)
-Trondheim
-4. Utdanning/yrke
-Pskykolog
-ii. Har brukerne brukt nettstedet før?
-Nei
-iii. Har brukerne brukt lignende nettsteder før?
-Nei
-vi. Hva forventer brukerne av slike nettsteder?
-1. Minstekrav?
-Enkelt å bruke, lite unødvendig.
-Forventer det vi har og faste gjøremål
-2. Ekstra funksjoner?
-Kalender for å holde styr på vors og besøk
-○ Etter testen
-i. Hvordan var helhetsinntrykket av nettstedet?
-Ok
-ii. Var layouten behagelig?
-For mye plass mellom alt (dødrom)
-iii. Var det enkelt å navigere og å få overblikk?
-For det meste – Det var ikke likt over alt. Som at noen steder krevde edit info før input kunne skrives i
-iv. Fant de det de lette etter?
-For det meste, sleit med gruppe ikonet og å lage kvitering
-vii. Var det noe som hindret navigeringen?
-Manglende funksjonalitet
-viii. Fant de noen brukskvalitetsfeil? 
-Nei
-ix. Er det noe de ønsker skulle være annerledes?
-Knapper over shoppinglist
-10. Hvem er med i testteamet?
--Martin Wangen
+### 9. Hvilke spørsmål skal vi stille brukerne før og etter testen?  
+○ Før testen  
+i. Demografiske spørsmål  
+1. Kjønn  
+Kvinne  
+2. Alder  
+23  
+3. Bosted (by)  
+Trondheim  
+4. Utdanning/yrke  
+Pskykolog  
+ii. Har brukerne brukt nettstedet før?  
+Nei  
+iii. Har brukerne brukt lignende nettsteder før?  
+Nei  
+vi. Hva forventer brukerne av slike nettsteder?  
+1. Minstekrav?  
+Enkelt å bruke, lite unødvendig.  
+Forventer det vi har og faste gjøremål  
+2. Ekstra funksjoner?  
+Kalender for å holde styr på vors og besøk  
+○ Etter testen  
+i. Hvordan var helhetsinntrykket av nettstedet?  
+Ok  
+ii. Var layouten behagelig?  
+For mye plass mellom alt (dødrom)  
+iii. Var det enkelt å navigere og å få overblikk?  
+For det meste – Det var ikke likt over alt. Som at noen steder krevde edit info før input kunne skrives i.  
+iv. Fant de det de lette etter?  
+For det meste, sleit med gruppe ikonet og å lage kvitering  
+vii. Var det noe som hindret navigeringen?  
+Manglende funksjonalitet  
+viii. Fant de noen brukskvalitetsfeil?   
+Nei  
+ix. Er det noe de ønsker skulle være annerledes?  
+Knapper over shoppinglist  
+10. Hvem er med i testteamet?  
+-Martin Wangen  
 
-11. Hvordan skal vi formidle funnene i testen?
+11. Hvordan skal vi formidle funnene i testen?  
 Svarene fra deltakerne blir registrert av testteamet og observasjoner fra
-testteamet selv blir skrevet i en sluttrapport.
+testteamet selv blir skrevet i en sluttrapport.  
