@@ -96,7 +96,7 @@ Gruppefunksjonalitet - Handleliste - Oppgjør
   * Oppretteren skal kunne velge at en person har betalt de (10)
   * En bruker skal kunne gi informasjon at de har betalt, som oppretteren skal kunne bekrefte (10)
 
-* 	Som oppretteren av et oppgjør ønsker jeg å kunne sende ut en påminnelse til de som skylder meg penger, slik at deltakerne husker på å betale meg(3)
+* Som oppretteren av et oppgjør ønsker jeg å kunne sende ut en påminnelse til de som skylder meg penger, slik at deltakerne husker på å betale meg(3)
   * Oppretteren skal kunne velge å sende en varsel til en bruker som skylder den penger(3)
   * Systemet skal sende regelmessige varsler om gjeld overskrider en viss tid (1)
 
