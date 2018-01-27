@@ -19,9 +19,9 @@
 3. Systemdokumentasjon
 
     * [Arkitektur](Architecture)
-    * [Klasser](Classes)
+    * [Classes](Classes)
     * [Database](Database)
-    * [Kodeinspeksjon og Testing](CITest)
+    * [Codeinspection and Testing](CITest)
     * [Sikkerhet](Security)
     * [Brukertester](Brukertester)
     
