@@ -27,10 +27,12 @@ Testing the design of application is done through user-tests. See "INSERT LINK T
 Service class (REST) testing is handled through creating HTTP-requests using tools such as Postman and curl.
   
 ## Code Coverage
-The project uses [codecov.io](https://codecov.io) for code coverage statistics.  
+The project uses [codecov.io](https://codecov.io) for code coverage statistics.   
+ 
  
 | Package      | Total Coverage | Tracked Files | Lines Hit     | Lines Partial| Line Missed|
 |--------------|----------------|---------------|---------------|--------------|------------|
 | src/main/java|    48.06%      |     2430      |       1168    |      172     | 1090       |
 |              |                |               |               |              |            |
-
+  
+For more detailed and updated stats: [Team 3 Codecov.io](https://codecov.io/gh/bjornkpu/HouseholdManager-Team3)
