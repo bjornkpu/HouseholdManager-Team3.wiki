@@ -83,9 +83,9 @@ Nei
 ix. Er det noe de ønsker skulle være annerledes?  
 Vil gjerne ha en beskrivende tekst med hver statistikk  
 
-10. Hvem er med i testteamet?  
+### 10. Hvem er med i testteamet?  
 -Mats Davidsen  
 
-11. Hvordan skal vi formidle funnene i testen?  
+### 11. Hvordan skal vi formidle funnene i testen?  
 Svarene fra deltakerne blir registrert av testteamet og observasjoner fra
 testteamet selv blir skrevet i en sluttrapport.   
