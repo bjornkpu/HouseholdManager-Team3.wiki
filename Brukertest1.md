@@ -84,9 +84,9 @@ viii. Fant de noen brukskvalitetsfeil?
 Nei  
 ix. Er det noe de ønsker skulle være annerledes?  
 Knapper over shoppinglist  
-10. Hvem er med i testteamet?  
+### 10. Hvem er med i testteamet?  
 -Martin Wangen  
 
-11. Hvordan skal vi formidle funnene i testen?  
+### 11. Hvordan skal vi formidle funnene i testen?  
 Svarene fra deltakerne blir registrert av testteamet og observasjoner fra
 testteamet selv blir skrevet i en sluttrapport.  
