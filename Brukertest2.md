@@ -47,13 +47,13 @@ Household Manager
 9. Hvilke spørsmål skal vi stille brukerne før og etter testen?  
 ○ Før testen  
 i. Demografiske spørsmål  
-1. Kjønn  
+1 Kjønn  
 Mann  
-2. Alder  
+2 Alder  
 21  
-3. Bosted (by)  
+3 Bosted (by)  
 Trondheim  
-4. Utdanning/yrke  
+4 Utdanning/yrke  
 Dataingeniør 1 året  
 ii. Har brukerne brukt nettstedet før?  
 Nei  
