@@ -14,7 +14,7 @@ Bør ikke stå “To be bought” når man assigner item
 ### Hva er formålet med brukertesten?  
 Formålet med denne brukertesten er å se om brukerne lett og intuitivt klarer å navigere seg rundt på siden. De skal også teste login, registrere brukere og shoppinglist.  
 
-2. Hvilken funksjonalitet skal testes?  
+### 2. Hvilken funksjonalitet skal testes?  
 - Navigere på siden  
 - Login  
 - registere brukere  
@@ -23,49 +23,49 @@ Formålet med denne brukertesten er å se om brukerne lett og intuitivt klarer �
 - markere varer som kjøpt   
 - opprette en receipt  
 -slette varer  
-3. Hva slags system skal vi teste?  
+### 3. Hva slags system skal vi teste?  
 Household Manager  
 
-4. Hva slags personer skal være testbrukere?  
+### 4. Hva slags personer skal være testbrukere?  
 - tilfeldige studenter ved NTNU, i alder 20-25 år  
 
-5. Hvor skal testen foregå?  
+### 5. Hvor skal testen foregå?  
 - testen skal foregå ved Kalvskinnet NTNU Trondheim.  
 
-6. Hva slags testutstyr skal brukerne benytte?  
+### 6. Hva slags testutstyr skal brukerne benytte?  
 - Laptop Windows  
 
-7. Hvilke oppgaver skal brukerne få?  
+### 7. Hvilke oppgaver skal brukerne få?  
 - skal logge seg inn på systemet og navigere seg til shoppinglist (med en gitt bruker)  
 -opprette en handleliste, legge til varer og slette varer  
 -opprette en kvittering fra en handleliste  
 -registrere en ny bruker  
 
-8. Hvilken timeplan skal vi følge?  
+### 8. Hvilken timeplan skal vi følge?  
 - testen blir utført på en pc, er beregnet 10 min per bruker.  
 
-9. Hvilke spørsmål skal vi stille brukerne før og etter testen?  
+### 9. Hvilke spørsmål skal vi stille brukerne før og etter testen?  
 ○ Før testen  
 i. Demografiske spørsmål  
-1 Kjønn  
+1. Kjønn  
 Mann  
-2 Alder  
+2. Alder  
 21  
-3 Bosted (by)  
+3. Bosted (by)  
 Trondheim  
-4 Utdanning/yrke  
+4. Utdanning/yrke  
 Dataingeniør 1 året  
-ii. Har brukerne brukt nettstedet før?  
+### ii. Har brukerne brukt nettstedet før?  
 Nei  
-iii. Har brukerne brukt lignende nettsteder før?  
+### iii. Har brukerne brukt lignende nettsteder før?  
 Nei  
-vi. Hva forventer brukerne av slike nettsteder?  
+### vi. Hva forventer brukerne av slike nettsteder?  
 1. Minstekrav?  
 Skal være intuitivt og fungere uten store feil.  
 
 2. Ekstra funksjoner?  
 Legge til hvor man kan få kjøpt de ulike tingene i handlelisten  
-○ Etter testen  
+### ○ Etter testen  
 i. Hvordan var helhetsinntrykket av nettstedet?  
 Bra  
 ii. Var layouten behagelig?  
@@ -85,6 +85,6 @@ Vil gjerne ha knappene “Create receipt” og “Delete current shoppinglist”
 10. Hvem er med i testteamet?  
 -Mats Davidsen  
 
-11. Hvordan skal vi formidle funnene i testen?  
+### 11. Hvordan skal vi formidle funnene i testen?  
 Svarene fra deltakerne blir registrert av testteamet og observasjoner fra
 testteamet selv blir skrevet i en sluttrapport.   
