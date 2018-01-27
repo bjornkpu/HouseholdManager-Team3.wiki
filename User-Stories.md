@@ -1,5 +1,5 @@
 User stories - utvidet versjon
-## Registrering og log-in
+### Registrering og log-in
 •	Som en bruker vil jeg kunne registrere meg til systemet vha. e-post, slik at jeg kan logge inn med mine egendefinerte kredentialer (9)
 •	Brukeren skal ha en bekreftelse vha. e-post at han er registrert (2)
 •	Brukeren aktiverer kontoen vha. denne e-posten (2)
@@ -9,7 +9,7 @@ User stories - utvidet versjon
 
 •	Som en bruker vil jeg kunne logge inn på en alternativ måte, f.eks via facebook, slik at jeg ikke nødvendigvis må registrere meg på vanlig måte (1)
 •	Brukeren skal få all nødvendig informasjon overført fra ekstern kilde (10)
-Profil, passord og konto
+### Profil, passord og konto
 •	Som en bruker vil jeg kunne logge ut av systemet, slik at jeg ikke bruker båndbredde på det når jeg er ferdig å bruke systemet (10)
 •	Brukeren skal få informasjon om at han/hun er logget ut (8)
 •	Brukeren skal bli sendt tilbake til innloggingssiden ved utlogging (8)
@@ -30,7 +30,7 @@ Profil, passord og konto
 •	Systemet skal slette nødvendige koblinger ved sletting av bruker (10)
 •	Brukeren kan ikke være medlem av noen grupper for å slette brukeren sin(6)
 
-Grupper - oppretting og administrering
+### Grupper - oppretting og administrering
 •	Som en bruker vil jeg kunne opprette en gruppe til meg og mitt kollektiv, hvor jeg selv er administrator, slik at vi kan benytte oss av systemets funksjonalitet (10)
 •	Brukeren skal enkelt kunne lage en ny gruppe (7)
 •	Brukeren skal kunne gi eget navn til lagde gruppa (7)
@@ -45,7 +45,7 @@ Grupper - oppretting og administrering
 •	Som en gruppeadministrator vil jeg kunne gi administrator-rolle til andre, slik at noen kan ta over hvis jeg forlater kollektivet (7)
 •	Administratorer kan kun være brukere som er medlemmer i gruppa (9)
 •	Brukeren skal kunne ha mulighet til å godta/avslå å bli administrator (3)
-Grupper - invitasjon og tilgjengelighet
+### Grupper - invitasjon og tilgjengelighet
 •	Som en bruker ønsker jeg en oversikt over hvilke grupper jeg er invitert til, slik at jeg lett kan gå inn og bli med eller avslå å bli med i disse (9)
 •	Brukeren skal ha en oversikt over grupper som de er blitt invitert til, med navn på gruppe (9)
 •	Brukeren skal kunne se navn på administratoren som har invitert de (9)
@@ -57,7 +57,7 @@ Grupper - invitasjon og tilgjengelighet
 •	Brukeren skal kunne se en oversikt over alle grupper de er med i (10)
 •	Brukeren skal kunne få en oversikt over medlemmer i spesifikke grupper de er med i (7)
 
-Gruppefunksjonalitet - Handleliste
+### Gruppefunksjonalitet - Handleliste
 •	Som en bruker ønsker jeg å kunne opprette flere felles handleliste i gruppa, slik at vi kan planlegge handling til forskjellige formål effektivt innad i kollektivet (8)
 •	Brukeren skal kunne opprette en ny handleliste med navn/beskrivelse (10)
 •	Andre brukere skal kunne få en varsel/visning av at en ny handleliste er opprettet (2)
@@ -109,13 +109,13 @@ Gruppefunksjonalitet - Handleliste - Oppgjør
 •	Brukeren skal kunne godta/avlså å være del av oppgjøret (8)
 •	Brukeren skal kunne ha oversikt over “påståtte” oppgjør med hvor mye som skyldes, og informasjon (8)
 
-Gruppefunksjonalitet - Newsfeed
+### Gruppefunksjonalitet - Newsfeed
 •	Som deltaker i en gruppe ønsker jeg en vegg å kunne publisere informasjon til de andre i kollektivet, slik at det kan være informasjonsflyt i kollektivet (7)
 •	Brukeren skal kunne få oversikt over hendelser i handlelister, gjøremål og oppgjør i gruppe-feed (2)
 •	Brukeren skal kunne får oversikt over annen viktig informasjon (fjerning av medlemmer, endring av administrator, mm.) i sin feed (1)
 •	Brukeren skal kunne få oversikt over wallposts (tekstpublikasjoner av  de andre brukerne) i sin feed (10)
 
-Gruppefunksjonalitet - Gjøremål
+### Gruppefunksjonalitet - Gjøremål
 •	Som bruker vil jeg opprette et gjøremål for gruppa med dato for utførelse og informasjon, slik at alle i gruppa kan se hva som skal gjøres(7)
 •	Oppretteren skal kunne opprette et enkelt gjøremål(10)
 •	Oppretteren skal kunne gi det opprettede gjøremålet en tittel og tilleggsinfo (9)
@@ -131,7 +131,7 @@ Gruppefunksjonalitet - Gjøremål
 •	Brukeren skal kunne sette status på et opprettet gjøremål (skal gjøre/gjort) (10)
 •	Oppretteren/alle medlemmer av gruppa skal få varsel/informasjon om status satt av en bruker (3)
 
-Gruppefunksjonalitet - Statistikk
+### Gruppefunksjonalitet - Statistikk
 •	Som bruker vil jeg se statistikk over gruppa jeg er medlem i, slik at jeg kan ha en oversikt for personlige grunner (7)
 •	Brukeren skal kunne se matematisk (tallbasert) statistikk over funksjoner i gruppa (4) 
 •	Brukeren skal kunne se visuell (grafbasert) statistikk over funksjoner i gruppa (8)
@@ -145,12 +145,12 @@ Gruppefunksjonalitet - Statistikk
 •	Brukeren skal kunne få statistikk over medlemmer som legger ut, skylder, eller er i null, og frekvensen av disse(7)
 •	Brukeren skal kunne få oversikt over personlige oppgjør(4)
 
-Statistikk(8):
+### Statistikk(8):
 •	Hvor ofte du kjøper TING(8)
 •	Hvem som skylder hvor mye (10)
 •	Hvem som gjør hvor mye gjøremål (7)
 
-IKKE FUNKSJONELLE KRAV:
+### IKKE FUNKSJONELLE KRAV:
 •	SQL-INJECTION (9)
 •	Cross-site scrpting (9)
 •	Transaksjoner (6)
