@@ -1,12 +1,12 @@
 # Brukertest 1
-Notater under test:
-Login bra 
-My profile gikk bra 
-Endring av navn gikk bra 
-Sliter med å komme seg ut av my profile 
-Finner ikke gruppeikoner
- Finner add gjøremål lett 
-Lager gjøremål enkelt, skjønte ikke kalender 
+Notater under test:  
+Login bra  
+My profile gikk bra  
+Endring av navn gikk bra  
+Sliter med å komme seg ut av my profile  
+Finner ikke gruppeikoner  
+ Finner add gjøremål lett  
+Lager gjøremål enkelt, skjønte ikke kalender  
 Slettet greit Fant shoppinglist og valgte lett shoppinglist 
 Vil ha knappene over shoppinglist grunnet lang shopinglist
  Legge til item gikk greit Markerte lett 
