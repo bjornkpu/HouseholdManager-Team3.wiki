@@ -25,9 +25,9 @@
     * [Sikkerhet](Security)
     * [Brukertester](Brukertester)
     
-4. Installasjon og Bruk
+4. Installation and user help
 
-    * [Brukermanual](Install)
+    * [Installation](Install)
     * [FAQ](Faq)
 
 Helpful pages for WIKI-editing in the **Markdown** format:
