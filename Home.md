@@ -23,7 +23,7 @@
     * [Database](Database)
     * [Kodeinspeksjon og Testing](CITest)
     * [Sikkerhet](Security)
-    * [Brukertester](Security)
+    * [Brukertester](Brukertester)
     
 4. Installasjon og Bruk
 
