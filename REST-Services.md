@@ -38,78 +38,77 @@
 ### NotificationService
 **rest//notifications/{userEmail}"**
  * GET
-  * Gets all the notifications to a user.
+   * Gets all the notifications to a user.
  * PUT
-  * Sets a notification to seen
-  * /seenAll/ - Updates all notifications to seen.
+   * Sets a notification to seen
+   * /seenAll/ - Updates all notifications to seen.
 ### SessionService
-**rest/session/
+**rest/session/**
  * GET
-  * Gets a session
+   * Gets a session
  * POST
-  * Creates a session
+   * Creates a session
  * DELETE
-  * Deletes a session
+   * Deletes a session
 ### ShoppingListService
 **/groups/{groupId}/shoppingLists/**
  * GET
-  * Gets all the shoppinglists connected to a group.
-  * Gets all the shoppinglists connected to a user and group.
-  * /{shoppingListId}/ - Gets a shoppinglist with id.
-  * /{shoppingListId}/items - Gets the items in a shoppinglist.
-  * /{shoppingListId}/items/{itemId} - Gets an item in the shoppinglist.
-  * /{shoppingListId}/users - Gets all the user connected to a shoppinglist.
+   * Gets all the shoppinglists connected to a group.
+   * Gets all the shoppinglists connected to a user and group.
+   * /{shoppingListId}/ - Gets a shoppinglist with id.
+   * /{shoppingListId}/items - Gets the items in a shoppinglist.
+   * /{shoppingListId}/items/{itemId} - Gets an item in the shoppinglist.
+   * /{shoppingListId}/users - Gets all the user connected to a shoppinglist.
  * POST
-  * /addShoppingList/ - Adds a shoppinglist.
-  * /{shoppingListId}/items - adds a item to shoppinglist.
-  * /{shoppingListId}/users - Adds  users to a shoppinglist.
-  * /{shoppingListId}/users/{userId} - adds a user to a shoppinglist.
+   * /addShoppingList/ - Adds a shoppinglist.
+   * /{shoppingListId}/items - adds a item to shoppinglist.
+   * /{shoppingListId}/users - Adds  users to a shoppinglist.
+   * /{shoppingListId}/users/{userId} - adds a user to a shoppinglist.
  * PUT
-  * Updates a shoppinglist.
-  * /items/{status} - Updates the status of a item.
+   * Updates a shoppinglist.
+   * /items/{status} - Updates the status of a item.
  * DELETE
-  * /{shoppingListId} - Deletes a shoppinglist.
-  * /{item} - deletes an item in a shoppinglist.
-  * /{shoppingListId}/users/{userId} - Removes a user from a shoppinglist.
+   * /{shoppingListId} - Deletes a shoppinglist.
+   * /{item} - deletes an item in a shoppinglist.
+   * /{shoppingListId}/users/{userId} - Removes a user from a shoppinglist.
 ### StatisticsService
 **/groups/{groupId}/statistics/**
  * GET
-  * Gets statistics chores per user
-  * /costs/ - Gets dispursements cost per user.
-  * /choreStatus/ - Gets chore status.
-  * /userDebt - Gets the user debt.
+   * Gets statistics chores per user
+   * /costs/ - Gets dispursements cost per user.
+   * /choreStatus/ - Gets chore status.
+   * /userDebt - Gets the user debt.
 ### TaskService
 **/groups/{groupId}/task/**
  * GET
-  * Gets all chores.
-  * /{choreId}/ - gets an chore
-  * /CompletedBy/{choreId} - Gets who the chore is completed by.
+   * Gets all chores.
+   * /{choreId}/ - gets an chore
+   * /CompletedBy/{choreId} - Gets who the chore is completed by.
  * POST
-  * Adds a chore.
+   * Adds a chore.
  * PUT
-  * /CompletedBy/{choreId} - Updates a chore with completed by.
-  * /{choreId} - Updates a chore.
+   * /CompletedBy/{choreId} - Updates a chore with completed by.
+   * /{choreId} - Updates a chore.
  * DELETE
-  * /{choreId} - Deletes a chore.
+   * /{choreId} - Deletes a chore.
 ### UserService
-**rest/user*
+**rest/user**
  * GET
-  * /{email} - gets an user
-  * /emailCheck/{email} - 
+   * /{email} - gets an user
+   * /emailCheck/{email} - Check if a email is valid.
  * POST
-  * Adds a user
+   * Adds a user
  * PUT
-  * /{user} - updates a user.
-  * /forgotPw/{toEmail} - Resets a password
+   * /{user} - updates a user.
+   * /forgotPw/{toEmail} - Resets a password
  * DELETE
-  * /{email} - Deletes a user
+   * /{email} - Deletes a user
 ### WallpostService
 **rest/wallposts**
  * GET
-  * /{groupId} - gets all the wallposts to a group.
-  * /{groupId}/{email} - gets all wallposts from a user
+   * /{groupId} - gets all the wallposts to a group.
+   * /{groupId}/{email} - gets all wallposts from a user
  * POST
-  * Posts a wallpost.
- * PUT
+   * Posts a wallpost.
  * DELETE
-  * Deletes a wallpost.
+   * Deletes a wallpost.
