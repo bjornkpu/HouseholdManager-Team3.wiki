@@ -88,7 +88,7 @@ Gruppefunksjonalitet - Handleliste - Oppgjør
 •	Oppretteren skal kunne velge individuelt, eller alle på handlelista, som deltakere i oppgjøret(9)
 •	Deltakere skal få varsel/informasjon om de er satt som deltaker eller ikke (5)
 
-•	Som oppretteren av et oppgjør ønsker jeg at oppgjøret viser hvem som skylder meg penger og hvor mye penger de skylder meg, slik at jeg har oversikt over det !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+•	Som oppretteren av et oppgjør ønsker jeg at oppgjøret viser hvem som skylder meg penger og hvor mye penger de skylder meg, slik at jeg har oversikt over det.
 •	Oppretteren skal kunne få en oversikt over deltakere som har sagt seg ferdig med handel, og hvor mye de har betalt
 •	Oppretteren skal kunne få oversikt over hvor mye noen skylder de, i forhold til betalinger
 
