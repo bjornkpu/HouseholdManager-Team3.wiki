@@ -1,0 +1,1 @@
+![Class diagram for the server](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/diagram.png?raw=true)
