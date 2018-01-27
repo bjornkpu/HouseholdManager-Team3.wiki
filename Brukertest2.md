@@ -65,7 +65,7 @@ Skal være intuitivt og fungere uten store feil.
 
 2. Ekstra funksjoner?  
 Legge til hvor man kan få kjøpt de ulike tingene i handlelisten  
-### ○ Etter testen  
+○ Etter testen  
 i. Hvordan var helhetsinntrykket av nettstedet?  
 Bra  
 ii. Var layouten behagelig?  
@@ -82,7 +82,7 @@ ix. Er det noe de ønsker skulle være annerledes?
 Når man trykker på knappen “Assign item” kunne teksten under “status” i tabellen bli til “assigned” istedenfor “To be bought”.  
 
 Vil gjerne ha knappene “Create receipt” og “Delete current shoppinglist” sammen med de andre knappene på denne siden. Vil gjerne bli sendt til siden for kvittering når man registrerer en ny kvittering.   
-10. Hvem er med i testteamet?  
+### 10. Hvem er med i testteamet?  
 -Mats Davidsen  
 
 ### 11. Hvordan skal vi formidle funnene i testen?  
