@@ -19,7 +19,7 @@
 3. Systemdokumentasjon
 
     * [Arkitektur](Architecture)
-    * [Classes](Classes)
+    * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/diagram.png?raw=true)
     * [Database](Database)
     * [Testing](Continuous-Integration-and-Testing)
     * [Sikkerhet](Security)
