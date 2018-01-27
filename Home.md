@@ -4,26 +4,26 @@
 ###### Household Manager description description
 
 ### WIKI Content:
-[Visjonsdokument](link to pdf download)
+[Vision Document](https://drive.google.com/open?id=1eO5yBYcHTHyx6gsWCu4oJ4o1JcQ8BT6_)
 
-1. System og krav
+1. System and demands
 
-    * [Systemkrav](Backlog)
-    * [Domenemodell](Domain)
+    * [System Demands](Backlog)
+    * [Domain Model](Domain)
 
-2. Konsept
+2. Concept
 
-    * [Modellering](Concept)
-    * [Illustrasjoner](Illu)
+    * [Modelling](Concept)
+    * [Illustrations](Illu)
 
-3. Systemdokumentasjon
+3. System Doc
 
-    * [Arkitektur](Architecture)
+    * [Architecture](Architecture)
     * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/diagram.png?raw=true)
     * [Database](Database)
     * [Testing](Continuous-Integration-and-Testing)
-    * [Sikkerhet](Security)
-    * [Brukertester](Brukertester)
+    * [Security](Security)
+    * [User tests](Brukertester)
     
 4. Installation and user help
 
