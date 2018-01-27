@@ -1,4 +1,4 @@
-## User stories - utvidet versjon
+## User stories / Product backlog (Norwegian)
 ### Registrering og log-in
 #### Som en bruker vil jeg kunne registrere meg til systemet vha. e-post, slik at jeg kan logge inn med mine egendefinerte kredentialer (9)
 - Brukeren skal ha en bekreftelse vha. e-post at han er registrert (2)
