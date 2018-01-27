@@ -24,7 +24,7 @@ Status of last build: [![Build Status](https://travis-ci.org/bjornkpu/HouseholdM
   
 Testing the design of application is done through user-tests. See "INSERT LINK TO USER TEST".  
   
-Service class testing is handled through creating HTTP-requests through tools such as Postman and curl.
+Service class (REST) testing is handled through creating HTTP-requests using tools such as Postman and curl.
   
 ## Code Coverage
 The project uses [codecov.io](https://codecov.io) for code coverage statistics.  
