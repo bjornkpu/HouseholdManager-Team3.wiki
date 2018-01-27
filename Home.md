@@ -21,7 +21,7 @@
     * [Arkitektur](Architecture)
     * [Classes](Classes)
     * [Database](Database)
-    * [Testing](Continuous Integration and Testing)
+    * [Testing](Continuous-Integration-and-Testing)
     * [Sikkerhet](Security)
     * [Brukertester](Brukertester)
     
