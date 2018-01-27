@@ -1,6 +1,6 @@
-#System
+# System
 
-##Arkitektur
+## Arkitektur
 ![Team 3 Architecture](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/Arcitecture.png)
 
 ## Project Structure
@@ -45,21 +45,21 @@
 |       `-- javadoc.html
 `-- pom.xml                                  <- Project config
 ```
-##Classes
+## Classes
 ![Class Diagram](https://raw.githubusercontent.com/bjornkpu/HouseholdManager-Team3/master/diagram.png)
 [Original picture here](https://raw.githubusercontent.com/bjornkpu/HouseholdManager-Team3/master/diagram.png)
 
-##REST-API
+## REST-API
 TODODODODODOODOD
 
-##Database
+## Database
 ![ER diagram](https://scontent-arn2-1.xx.fbcdn.net/v/t35.0-12/27393346_10155969006845930_873151064_o.jpg?oh=77fc60afee6406417ee5087bc906827c&oe=5A6ED050)
 [Original picture here](https://scontent-arn2-1.xx.fbcdn.net/v/t35.0-12/27393346_10155969006845930_873151064_o.jpg?oh=77fc60afee6406417ee5087bc906827c&oe=5A6ED050)
 
-##Javadoc
+## Javadoc
 LINK HERE
 
-##Installation
+## Installation
 TODODODOOD
 
 ## Continuous Integration
