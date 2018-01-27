@@ -1,5 +1,5 @@
 User stories - utvidet versjon
-# Registrering og log-in
+## Registrering og log-in
 •	Som en bruker vil jeg kunne registrere meg til systemet vha. e-post, slik at jeg kan logge inn med mine egendefinerte kredentialer (9)
 •	Brukeren skal ha en bekreftelse vha. e-post at han er registrert (2)
 •	Brukeren aktiverer kontoen vha. denne e-posten (2)
