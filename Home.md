@@ -26,7 +26,7 @@
 
 # System
 
-## Arkitektur
+## Architecture
 ![Team 3 Architecture](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/Arcitecture.png)
 
 ## Project Structure
