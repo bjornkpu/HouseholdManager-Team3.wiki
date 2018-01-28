@@ -1,7 +1,6 @@
 # Household Manager
 -----
 
-###### Household Manager description description
 
 ### WIKI Content:
 [Vision Document](https://drive.google.com/open?id=1eO5yBYcHTHyx6gsWCu4oJ4o1JcQ8BT6_)
@@ -30,7 +29,3 @@ Helpful pages for WIKI-editing in the **Markdown** format:
 [Markdown user help](https://gitlab.stud.iie.ntnu.no/help/user/markdown#wiki-specific-markdown)
 
 [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
-
-> what the fuck is this shit
-
-*Mahatma Ghandi*
