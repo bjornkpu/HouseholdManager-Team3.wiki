@@ -11,21 +11,16 @@
     * [System Demands](Backlog)
     * [Domain Model](Domain)
 
-2. Concept
-
-    * [Modelling](Concept)
-    * [Illustrations](Illu)
-
-3. System Doc
+2. System Doc
 
     * [Architecture](Architecture)
-    * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/diagram.png?raw=true)
+    * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/docs/diagram.png?raw=true)
     * [Database](Database)
-    * [Testing](Continuous-Integration-and-Testing)
+    * [CI and Testing](Continuous-Integration-and-Testing)
     * [Security](Security)
     * [User tests](Brukertester)
     
-4. Installation and user help
+3. Installation and user help
 
     * [Installation](Install)
     * [FAQ](Faq)
