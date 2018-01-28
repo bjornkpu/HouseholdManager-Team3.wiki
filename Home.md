@@ -10,7 +10,7 @@
     * [System Demands](Backlog)
     * [Domain Model](Domain)
 
-2. System Doc
+2. [System Doc](#system)
 
     * [Architecture](Architecture)
     * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/docs/diagram.png?raw=true)
