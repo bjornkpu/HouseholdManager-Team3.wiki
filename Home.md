@@ -197,7 +197,7 @@
 
 ## Domain Model
 
-![Team 3 Domain Modell](https://imgur.com/a/W55lp)
+![Team 3 Domain Modell](https://imgur.com/a/Z7K08)
 
 
 # System
