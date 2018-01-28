@@ -5,10 +5,10 @@
 ### WIKI Content:
 [Vision Document](https://drive.google.com/open?id=1eO5yBYcHTHyx6gsWCu4oJ4o1JcQ8BT6_)
 
-1. System and demands
+1. [System and demands](#system-demands)
 
-    * [System Demands](Backlog)
-    * [Domain Model](Domain)
+    * [System Demands](##User stories / Product backlog (Norwegian))
+    * [Domain Model](##Domain Model)
 
 2. [System Doc](#system)
 
