@@ -197,7 +197,7 @@
 
 ## Domain Model
 
-MANGLER!!!!
+![Team 3 Domain Modell](https://imgur.com/a/W55lp)
 
 
 # System
