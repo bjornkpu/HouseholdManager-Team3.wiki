@@ -197,7 +197,7 @@
 
 ## Domain Model
 
-![Team 3 Domain Modell](https://imgur.com/a/Z7K08)
+![Team 3 Domain Modell](https://github.com/bjornkpu/HouseholdManager-Team3/blob/master/HHM%20-%20Domenemodell.jpg)
 
 
 # System
