@@ -12,12 +12,17 @@
 
 2. [System Doc](#system)
 
-    * [Architecture](Architecture)
-    * [Classes](https://github.com/bjornkpu/HouseholdManager-Team3/raw/master/docs/diagram.png?raw=true)
-    * [Database](Database)
-    * [CI and Testing](Continuous-Integration-and-Testing)
-    * [Security](Security)
-    * [User tests](Brukertester)
+    * [Architecture](#architecture)
+    * [Project Structure](#project-structure)
+    * [Classes](#classes)
+    * [Rest-API](#rest-api)
+    * [Database](#database)
+    * [JavaDoc](#javadoc)
+    * [Installation](#installation)
+    * [Continuous Integration](#continuous-integration)
+    * [Testing and Code Coverage](#testing-and-code-coverage)
+    * [System Security](#system-security)
+    * [FAQ](#frequently-asked-questions)
     
 3. Installation and user help
 
