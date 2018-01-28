@@ -7,8 +7,8 @@
 
 1. [System and demands](#system-demands)
 
-    * [System Demands](##User stories / Product backlog (Norwegian))
-    * [Domain Model](##Domain Model)
+    * [System Demands](##User-stories--Product-backlog-(Norwegian))
+    * [Domain Model](##Domain-Model)
 
 2. [System Doc](#system)
 
